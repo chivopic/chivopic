@@ -1,30 +1,35 @@
-<p align="center">
+<p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark-v2.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light-v2.svg" />
-    <img alt="Chiv — AI Enthusiast & World Explorer" src="./assets/hero-light-v2.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/shenzhen-night.svg">
+    <img src="./assets/shenzhen-sunset.svg" width="100%" alt="Hi, I’m Chiv. A blue cat in headphones writes code above Shenzhen Bay.">
   </picture>
 </p>
 
-### Selected Builds
+I build tools for people who live in the terminal and people who listen to three-hour podcasts. **I’m both.**
 
-| Project | Stack | Story |
-| :--- | :--- | :--- |
-| **[PodSwipe](https://github.com/chivopic/podswipe)** · [Website ↗](https://podswipe.vercel.app) | `Swift` · `SwiftUI` | Wanted to skip podcast ads by swiping my AirPods stem—built a zero-dependency native iOS player for it. |
-| **[chivgent](https://github.com/chivopic/chivgent)** | `TypeScript` | A minimal multi-provider coding-agent CLI built to deeply understand how agent harnesses really work. |
-| **[fold-ade](https://github.com/chivopic/fold-ade)** | `JavaScript` | A fast, local-first workspace for Codex CLI with zero npm dependencies. |
-| **[CueCraft 3D](https://github.com/chivopic/real-billiards-3d)** | `TypeScript` · `Three.js` | 3D billiards simulator with 480Hz rigid-body spin physics, procedural PBR visuals, and synthesized Web Audio. |
-| **[codex-host](https://github.com/chivopic/codex-host)** | `TypeScript` | Run Pi and Claude Code directly inside Codex Desktop. |
+### Selected projects
 
-### What Drives Me
+<img src="./assets/headphones.svg" width="24" align="middle" alt=""> &nbsp;**[PodSwipe](https://github.com/chivopic/podswipe)** &nbsp; `SwiftUI` &nbsp; [Website ↗](https://podswipe.vercel.app)<br>
+I wanted to skip podcast ads with my phone in my pocket. On AirPods Pro, swipe up on the stem to skip 15 seconds or down to replay them.
 
-- **Explore the world** — curiosity outside the screen is where the most interesting ideas come from.
-- **Spot real needs** — my favorite projects start from a tiny everyday friction I refuse to ignore.
-- **All-in on AI** — an AI enthusiast treating models and agents as a daily playground and co-builder.
-- **Keep leveling up** — ship fast, learn in public, and make tomorrow's craft sharper than today's.
+<img src="./assets/terminal.svg" width="24" align="middle" alt=""> &nbsp;**[chivgent](https://github.com/chivopic/chivgent)** &nbsp; `TypeScript` &nbsp; [How it works ↗](https://github.com/chivopic/chivgent/blob/main/docs/architecture.md)<br>
+I built an AI coding agent to see what happens between a prompt and a patch. It can edit files, run commands, and resume a session in your terminal.
+
+<img src="./assets/folder.svg" width="24" align="middle" alt=""> &nbsp;**[Fold ADE](https://github.com/chivopic/fold-ade)** &nbsp; `JavaScript`<br>
+A local workspace for Codex CLI. Read the chat, inspect commands, and review Git diffs in one browser tab. No npm packages required.
+
+<img src="./assets/eight-ball.svg" width="24" align="middle" alt=""> &nbsp;**[CueCraft 3D](https://github.com/chivopic/real-billiards-3d)** &nbsp; `Three.js` &nbsp; [Play a rack ↗](https://real-billiards-3d.vercel.app)<br>
+A browser pool game with a 480 Hz physics engine. Hit the cue ball below center and watch it spin back in slow motion.
+
+I’m also exploring [CodexHost](https://github.com/chivopic/codex-host) (fork), which runs Pi and Claude Code inside Codex Desktop.
 
 ---
 
-<p align="center">
-  <sub>Explore the world. Spot real needs. Keep leveling up.</sub>
-</p>
+<details>
+<summary>Feed the cat &nbsp;·&nbsp; 饭饭！</summary>
+
+<img src="./assets/dinner.svg" width="212" alt="A very happy blue cat with a full pink bowl.">
+
+Want company in your terminal? [chivpet](https://github.com/chivopic/chivpet) naps while you think and cheers when your tests pass.
+
+</details>
