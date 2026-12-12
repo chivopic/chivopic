@@ -9,17 +9,17 @@ I build tools for people who live in the terminal and people who listen to three
 
 ### Selected projects
 
-<img src="./assets/headphones.svg" width="24" align="middle" alt=""> &nbsp;**[PodSwipe](https://github.com/chivopic/podswipe)** &nbsp; `SwiftUI` &nbsp; [Website ↗](https://podswipe.vercel.app)<br>
+<img src="./assets/headphones.svg" width="24" align="middle" alt=""> &nbsp;**[PodSwipe](https://github.com/chivopic/podswipe)** &nbsp; `SwiftUI` &nbsp; [Website&nbsp;↗](https://podswipe.vercel.app)<br>
 I wanted to skip podcast ads with my phone in my pocket. On AirPods Pro, swipe up on the stem to skip 15 seconds or down to replay them.
 
-<img src="./assets/terminal.svg" width="24" align="middle" alt=""> &nbsp;**[chivgent](https://github.com/chivopic/chivgent)** &nbsp; `TypeScript` &nbsp; [How it works ↗](https://github.com/chivopic/chivgent/blob/main/docs/architecture.md)<br>
+<img src="./assets/terminal.svg" width="24" align="middle" alt=""> &nbsp;**[chivgent](https://github.com/chivopic/chivgent)** &nbsp; `TypeScript` &nbsp; [Design&nbsp;↗](https://github.com/chivopic/chivgent/blob/main/docs/architecture.md)<br>
 I built an AI coding agent to see what happens between a prompt and a patch. It can edit files, run commands, and resume a session in your terminal.
 
 <img src="./assets/folder.svg" width="24" align="middle" alt=""> &nbsp;**[Fold ADE](https://github.com/chivopic/fold-ade)** &nbsp; `JavaScript`<br>
-A local workspace for Codex CLI. Read the chat, inspect commands, and review Git diffs in one browser tab. No npm packages required.
+A local Codex CLI workspace with chat, commands, and Git diffs in one browser tab. Zero npm dependencies.
 
-<img src="./assets/eight-ball.svg" width="24" align="middle" alt=""> &nbsp;**[CueCraft 3D](https://github.com/chivopic/real-billiards-3d)** &nbsp; `Three.js` &nbsp; [Play a rack ↗](https://real-billiards-3d.vercel.app)<br>
-A browser pool game with a 480 Hz physics engine. Hit the cue ball below center and watch it spin back in slow motion.
+<img src="./assets/eight-ball.svg" width="24" align="middle" alt=""> &nbsp;**[CueCraft 3D](https://github.com/chivopic/real-billiards-3d)** &nbsp; `Three.js` &nbsp; [Play&nbsp;↗](https://real-billiards-3d.vercel.app)<br>
+A 480 Hz pool simulation. Hit the cue ball below center and watch it spin back in slow motion.
 
 I’m also exploring [CodexHost](https://github.com/chivopic/codex-host) (fork), which runs Pi and Claude Code inside Codex Desktop.
 
