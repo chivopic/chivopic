@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="label" width="212" height="100" viewBox="0 0 106 50" shape-rendering="crispEdges">
+  <title id="label">The blue cat has had dinner. It purrs and sends back a heart.</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #heart {animation: purr 2s steps(6) infinite}
+      #cat {animation: hop 2s steps(4) infinite}
+    }
+    @keyframes purr {0% {opacity:0} 20%,70% {opacity:1} 100% {opacity:0;transform:translateY(-6px)}}
+    @keyframes hop {0%,28%,54%,100% {transform:none} 40% {transform:translateY(-3px)}}
+  </style>
+  <path fill="#887eb2" d="M21 41h60v1h4v2H13v-2h8z" opacity=".32"/>
+  <g id="heart">
+    <path fill="#1a1733" d="M50 6h3v1h-3zM55 6h3v1h-3zM49 7h1v1h-1zM53 7h2v1h-2zM58 7h1v1h-1zM49 8h1v1h-1zM58 8h1v1h-1zM49 9h1v1h-1zM58 9h1v1h-1zM50 10h1v1h-1zM57 10h1v1h-1zM51 11h1v1h-1zM56 11h1v1h-1zM52 12h1v1h-1zM55 12h1v1h-1zM53 13h2v1h-2z"/>
+    <path fill="#fff9e1" d="M50 7h1v1h-1zM50 8h1v1h-1z"/>
+    <path fill="#ff7186" d="M51 7h2v1h-2zM55 7h3v1h-3zM51 8h7v1h-7zM50 9h8v1h-8zM51 10h6v1h-6zM52 11h4v1h-4zM53 12h2v1h-2z"/>
+  </g>
+  <g id="cat">
+    <path fill="#1a1733" d="M32 13h4v2h-4zM56 13h4v2h-4zM30 15h2v2h-2zM36 15h2v2h-2zM54 15h2v2h-2zM60 15h2v2h-2zM30 17h2v2h-2zM38 17h16v2h-16zM60 17h2v2h-2zM30 19h2v2h-2zM60 19h2v2h-2zM28 21h2v2h-2zM62 21h2v2h-2zM26 23h2v2h-2zM64 23h2v2h-2zM70 23h4v2h-4zM26 25h2v2h-2zM34 25h4v2h-4zM50 25h4v2h-4zM64 25h2v2h-2zM68 25h2v2h-2zM72 25h2v2h-2zM26 27h2v2h-2zM32 27h2v2h-2zM38 27h2v2h-2zM48 27h2v2h-2zM54 27h2v2h-2zM64 27h2v2h-2zM68 27h2v2h-2zM72 27h2v2h-2zM26 29h2v2h-2zM40 29h2v2h-2zM46 29h2v2h-2zM64 29h4v2h-4zM72 29h2v2h-2zM26 31h2v2h-2zM42 31h4v2h-4zM64 31h2v2h-2zM70 31h2v2h-2zM28 33h2v2h-2zM70 33h2v2h-2zM30 35h2v2h-2zM66 35h4v2h-4zM30 37h2v2h-2zM62 37h4v2h-4zM32 39h6v2h-6zM42 39h8v2h-8zM54 39h8v2h-8zM38 41h4v2h-4zM50 41h4v2h-4z"/>
+    <path fill="#62e4ec" d="M32 15h4v2h-4zM56 15h4v2h-4zM32 17h2v2h-2zM36 17h2v2h-2zM54 17h2v2h-2zM58 17h2v2h-2zM32 19h28v2h-28zM30 21h32v2h-32zM28 23h34v2h-34zM28 25h6v2h-6zM38 25h12v2h-12zM54 25h8v2h-8zM70 25h2v2h-2zM28 27h4v2h-4zM34 27h4v2h-4zM40 27h8v2h-8zM50 27h4v2h-4zM56 27h6v2h-6zM70 27h2v2h-2zM28 29h2v2h-2zM36 29h4v2h-4zM48 29h4v2h-4zM58 29h4v2h-4zM68 29h2v2h-2zM28 31h14v2h-14zM46 31h14v2h-14zM66 31h2v2h-2zM30 33h8v2h-8zM50 33h10v2h-10zM66 33h2v2h-2zM32 35h4v2h-4zM52 35h6v2h-6zM32 37h6v2h-6zM50 37h6v2h-6zM38 39h4v2h-4zM50 39h4v2h-4z"/>
+    <path fill="#eb9cbd" d="M34 17h2v2h-2zM56 17h2v2h-2zM30 29h6v2h-6zM52 29h6v2h-6z"/>
+    <path fill="#299ed1" d="M62 23h2v2h-2zM62 25h2v2h-2zM62 27h2v2h-2zM62 29h2v2h-2zM70 29h2v2h-2zM60 31h4v2h-4zM68 31h2v2h-2zM60 33h6v2h-6zM68 33h2v2h-2zM58 35h8v2h-8zM56 37h6v2h-6z"/>
+    <path fill="#fff9e1" d="M42 29h4v2h-4zM38 33h12v2h-12zM36 35h16v2h-16zM38 37h12v2h-12z"/>
+  </g>
+  <path fill="#ffce72" d="M18 28h2v2h-2zM18 30h2v2h-2zM22 30h2v2h-2zM28 30h2v2h-2z"/>
+  <path fill="#efa353" d="M24 28h2v2h-2zM16 30h2v2h-2zM24 30h4v2h-4z"/>
+  <path fill="#1a1733" d="M20 30h2v2h-2zM16 32h16v2h-16zM14 34h2v2h-2zM32 34h2v2h-2zM14 36h2v2h-2zM32 36h2v2h-2zM12 38h2v2h-2zM34 38h2v2h-2zM12 40h2v2h-2zM34 40h2v2h-2zM12 42h2v2h-2zM34 42h2v2h-2zM14 44h20v2h-20z"/>
+  <path fill="#eb9cbd" d="M16 34h16v2h-16zM16 36h2v2h-2zM22 36h4v2h-4zM30 36h2v2h-2zM14 38h8v2h-8zM26 38h6v2h-6zM14 40h6v2h-6zM28 40h4v2h-4z"/>
+  <path fill="#fff9e1" d="M18 36h4v2h-4zM26 36h4v2h-4zM22 38h4v2h-4zM20 40h8v2h-8z"/>
+  <path fill="#8969ae" d="M32 38h2v2h-2zM32 40h2v2h-2zM14 42h20v2h-20z"/>
+  <path fill="#f5b348" d="M18 17v2h-1v1h-2v1h2v1h1v2h1v-2h1v-1h2v-1h-2v-1h-1v-2z"/>
+  <path fill="#f5b348" d="M84 15v2h-1v1h-2v1h2v1h1v2h1v-2h1v-1h2v-1h-2v-1h-1v-2z"/>
+</svg>
