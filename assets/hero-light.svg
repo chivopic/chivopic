@@ -73,15 +73,15 @@
 
     <!-- Left Editorial Block -->
     <g transform="translate(42, 48)">
-      <rect x="0" y="0" width="136" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.82" stroke="#000000" stroke-opacity="0.08"/>
+      <rect x="0" y="0" width="146" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.82" stroke="#000000" stroke-opacity="0.08"/>
       <circle class="pulse" cx="15" cy="13" r="4" fill="#28C840"/>
-      <text x="27" y="17" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="500" fill="#3A3A3C">Building in public</text>
+      <text x="27" y="17" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="500" fill="#3A3A3C">Exploring &amp; Shipping</text>
 
       <text x="0" y="76" class="title">Chiv</text>
-      <text x="0" y="104" class="role">AI-Native Software Engineer · Builder · Explorer</text>
-      <text x="0" y="128" class="role">Orchestrating intelligence into resilient, zero-bloat systems.</text>
+      <text x="0" y="104" class="role">AI Enthusiast · World Explorer · Indie Builder</text>
+      <text x="0" y="128" class="role">Exploring the world, spotting real needs, leveling up daily.</text>
 
-      <text x="0" y="164" class="motto">REASON · ORCHESTRATE · EXECUTE</text>
+      <text x="0" y="164" class="motto">EXPLORE · DISCOVER · COMPOUND</text>
     </g>
 
     <!-- Right Minimalist Glass Terminal -->
@@ -93,11 +93,11 @@
       <circle cx="48" cy="16" r="4.5" fill="#28C840"/>
       <text x="148" y="20" class="term-hdr">chiv — zsh</text>
 
-      <text x="20" y="60" class="term-cmd"><tspan class="term-acc">❯</tspan> chiv --focus</text>
-      <text x="20" y="88" class="term-out"><tspan class="term-acc">▸</tspan> AI Agents &amp; Harness Architecture</text>
-      <text x="20" y="114" class="term-out"><tspan class="term-acc">▸</tspan> World Models &amp; Intelligent Systems</text>
-      <text x="20" y="140" class="term-out"><tspan class="term-acc">▸</tspan> Native iOS / Zero-Dependency Craft</text>
-      <rect class="cursor" x="282" y="128" width="7.5" height="14" rx="1.5" fill="#0071E3"/>
+      <text x="20" y="60" class="term-cmd"><tspan class="term-acc">❯</tspan> chiv --now</text>
+      <text x="20" y="88" class="term-out"><tspan class="term-acc">▸</tspan> Exploring the world &amp; real-life needs</text>
+      <text x="20" y="114" class="term-out"><tspan class="term-acc">▸</tspan> Obsessed with AI agents &amp; new models</text>
+      <text x="20" y="140" class="term-out"><tspan class="term-acc">▸</tspan> Shipping small tools, growing daily</text>
+      <rect class="cursor" x="288" y="128" width="7.5" height="14" rx="1.5" fill="#0071E3"/>
     </g>
 
     <!-- Subtle Animated Bottom Signal Line -->
