@@ -12,8 +12,6 @@
 | :--- | :--- | :--- |
 | **[PodSwipe](https://github.com/chivopic/podswipe)** · [Website ↗](https://podswipe.vercel.app) | `Swift` · `SwiftUI` | Wanted to skip podcast ads by swiping my AirPods stem—built a zero-dependency native iOS player for it. |
 | **[chivgent](https://github.com/chivopic/chivgent)** | `TypeScript` | A minimal multi-provider coding-agent CLI built to deeply understand how agent harnesses really work. |
-| **[fold-ade](https://github.com/chivopic/fold-ade)** | `JavaScript` | A fast, local-first workspace for Codex CLI with zero npm dependencies. |
-| **[CueCraft 3D](https://github.com/chivopic/real-billiards-3d)** | `TypeScript` · `Three.js` | 3D billiards simulator with 480Hz rigid-body spin physics, procedural PBR visuals, and synthesized Web Audio. |
 | **[codex-host](https://github.com/chivopic/codex-host)** | `TypeScript` | Run Pi and Claude Code directly inside Codex Desktop. |
 
 ### What Drives Me
